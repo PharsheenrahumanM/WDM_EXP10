@@ -1,5 +1,5 @@
 ### EX10 [PROJECT] Sentimental Analysis on Any Dataset Using Rapidminer
-### DATE: 08/12/2026
+
 ### AIM: To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
 ### Description: 
 Sentiment analysis is a Natural Language Processing (NLP) technique used to identify and classify opinions expressed in textual data as positive, negative, or neutral. RapidMiner provides tools to import, process, and analyze datasets without complex coding. In this experiment, the VADER algorithm is used to determine sentiment scores from textual data. The analyzed results can be visualized and exported into an Excel file for further interpretation and decision-making.
